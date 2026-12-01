@@ -1,5 +1,12 @@
 # Flutter for Visual Studio Code
 
+> [!IMPORTANT]
+> **This repository has moved and is archived.**
+>
+> Development of the Flutter extension for Visual Studio Code now lives in the [`Dart-Code/Dart-Code`](https://github.com/Dart-Code/Dart-Code) repository under [`extensions/flutter/`](https://github.com/Dart-Code/Dart-Code/tree/master/extensions/flutter).
+>
+> Please open issues, pull requests, and contributions in [`Dart-Code/Dart-Code`](https://github.com/Dart-Code/Dart-Code) (see [`CONTRIBUTING.md`](https://github.com/Dart-Code/Dart-Code/blob/master/CONTRIBUTING.md)).
+
 [![Discord Chat](https://img.shields.io/badge/chat-discord-blue.svg)](https://discord.gg/xSTPEqm)
 [![Follow on Twitter](https://img.shields.io/badge/twitter-dartcode-blue.svg)](https://twitter.com/DartCode)
 [![Follow on Bluesky](https://img.shields.io/badge/bluesky-dartcode.org-blue.svg)](https://bsky.app/profile/dartcode.org)
@@ -46,4 +53,4 @@ This extension depends on and automatically installs the [Dart extension](https:
 
 The companion Dart extension collects basic anonymous usage analytics — such as extension, editor, and SDK versions, platform, certain commands and debug session types, and a few feature settings — to help guide development.
 
-A complete list of collected events and properties is available in the [analytics documentation](https://dartcode.org/docs/analytics/) and [`telemetry.json`](https://github.com/Dart-Code/Dart-Code/blob/master/telemetry.json). Reporting can be disabled via VS Code's **Telemetry: Telemetry Level** setting (and also respects `DO_NOT_TRACK=1` and Dart/Flutter tooling telemetry opt-out).
+A complete list of collected events and properties is available in the [analytics documentation](https://dartcode.org/docs/analytics/) and [`telemetry.json`](https://github.com/Dart-Code/Dart-Code/blob/master/extensions/dart/telemetry.json). Reporting can be disabled via VS Code's **Telemetry: Telemetry Level** setting (and also respects `DO_NOT_TRACK=1` and Dart/Flutter tooling telemetry opt-out).
